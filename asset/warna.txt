@@ -1,0 +1,2 @@
+biru : #FFE200
+Kuning : #003E69
